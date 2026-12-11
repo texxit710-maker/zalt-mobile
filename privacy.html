@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zalt — Политика конфиденциальности</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    background: radial-gradient(1200px 600px at 80% -10%, rgba(124,108,255,.25), transparent 60%),
+                radial-gradient(900px 500px at -10% 110%, rgba(78,199,240,.18), transparent 60%),
+                #0B0E14;
+    color: #fff;
+    font: 16px/1.6 "Manrope", -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .logo {
+    width: 44px; height: 44px; border-radius: 12px;
+    background: linear-gradient(135deg, #7C6CFF, #6C8CFF 55%, #4EC7F0);
+    display: grid; place-items: center;
+    font-weight: 800; font-size: 22px;
+  }
+  .brand b { font-size: 20px; }
+  .brand span { color: #B7C2D8; font-size: 13px; }
+  h1 { font-size: 30px; margin: 0 0 4px; }
+  .muted { color: #8A97AF; font-size: 13px; margin: 0 0 28px; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  p, li { color: #D7DEEA; }
+  ul { padding-left: 22px; }
+  a { color: #8AA4FF; }
+  .card {
+    background: #141A25; border: 1px solid #222B3B; border-radius: 18px;
+    padding: 18px 20px; margin-top: 18px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <div class="logo">Z</div>
+    <div><b>Zalt</b><br><span>zapret manager</span></div>
+  </div>
+
+  <h1>Политика конфиденциальности</h1>
+  <p class="muted">Действует с 11 декабря 2026 года</p>
+
+  <div class="card">
+    <p><b>Коротко:</b> приложение не собирает, не хранит и не передаёт ваши персональные данные.</p>
+  </div>
+
+  <h2>Локальный VPN</h2>
+  <p>Zalt использует системный сервис <b>VpnService</b> для локальной обработки сетевого
+  трафика на вашем устройстве. Трафик не направляется на удалённые серверы — у приложения
+  нет собственного VPN-сервера, и разработчик не получает доступ к вашему трафику.</p>
+
+  <h2>Какие данные обрабатываются</h2>
+  <ul>
+    <li>Настройки приложения (выбранная стратегия, порт, списки доменов) хранятся локально на устройстве.</li>
+    <li>Сетевой трафик обрабатывается на устройстве и не передаётся разработчику.</li>
+    <li>Приложение не использует аккаунты, аналитику и рекламу.</li>
+  </ul>
+
+  <h2>Разрешения</h2>
+  <ul>
+    <li><b>VPN (VpnService)</b> — для локальной обработки трафика. Без него основная функция недоступна.</li>
+    <li><b>Уведомления</b> — чтобы показывать состояние подключения (по желанию).</li>
+    <li><b>Автозапуск</b> — по желанию, для автоматического подключения после перезагрузки.</li>
+  </ul>
+
+  <h2>Передача данных третьим лицам</h2>
+  <p>Приложение не передаёт данные третьим лицам. Оно не содержит рекламных SDK,
+  аналитических SDK и трекеров.</p>
+
+  <h2>Дети</h2>
+  <p>Приложение не предназначено для детей и не собирает данные о них.</p>
+
+  <h2>Изменения</h2>
+  <p>Актуальная версия политики всегда доступна на этой странице. При существенных
+  изменениях мы обновим дату в начале документа.</p>
+
+  <h2>Контакты</h2>
+  <p>Вопросы по конфиденциальности: <a href="https://github.com/texxit710-maker/zalt-mobile/issues">GitHub Issues</a>.</p>
+</main>
+</body>
+</html>
